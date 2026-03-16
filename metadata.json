@@ -1,0 +1,5 @@
+{
+  "name": "需求文档 AI 合理性分析工具",
+  "description": "一个利用 Gemini AI 分析和验证项目需求文档的智能平台，确保文档的完整性、可行性和逻辑一致性。",
+  "requestFramePermissions": []
+}
